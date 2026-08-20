@@ -1,0 +1,135 @@
+{
+  "project_overview": {
+    "name": "ELKYRIA PROD",
+    "type": "marketing_site",
+    "description": "Awwwards-level digital communication agency website. Dark cinematic aesthetic, high-end feel.",
+    "theme": "dark",
+    "languages": ["fr", "en"]
+  },
+  "typography": {
+    "primary_font": "Poppins",
+    "import_instruction": "Import Poppins (weights 300, 400, 500, 600, 700, 800) from Google Fonts in index.css",
+    "headings": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tighter leading-none text-white",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white",
+      "h3": "text-2xl sm:text-3xl font-semibold text-gray-100",
+      "h4": "text-xl font-medium text-gray-200"
+    },
+    "body": "text-base sm:text-lg text-gray-400 leading-relaxed font-light",
+    "labels": "text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase text-[#0066FF]"
+  },
+  "colors": {
+    "background": {
+      "primary": "#0A0A0A",
+      "secondary": "#111111",
+      "card": "#151515"
+    },
+    "brand": {
+      "blue": "#0066FF",
+      "blue_hover": "#0052CC",
+      "blue_glow": "rgba(0, 102, 255, 0.5)"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#9CA3AF",
+      "muted": "#4B5563"
+    },
+    "border": {
+      "light": "rgba(255, 255, 255, 0.1)",
+      "focus": "#0066FF"
+    }
+  },
+  "layouts": {
+    "container": "max-w-7xl mx-auto px-6 sm:px-8 md:px-12",
+    "section": "py-24 sm:py-32",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8",
+    "card": "bg-[#151515] border border-white/5 rounded-3xl p-8 sm:p-12 hover:border-white/10 transition-colors duration-300"
+  },
+  "motion": {
+    "library": "framer-motion",
+    "scroll": "lenis",
+    "hero_reveal": "Line-by-line masked reveal. Use overflow-hidden on text lines and translateY(100%) to 0.",
+    "scroll_reveal": "Fade up and slight scale (0.95 to 1) for sections on scroll using Framer Motion's whileInView.",
+    "parallax": "Subtle parallax on hero background and large images using Framer Motion's useScroll.",
+    "marquee": "Use react-fast-marquee for a slow editorial ribbon (e.g., 'BRANDS WE TRUST' or 'OUR EXPERTISE')."
+  },
+  "components": {
+    "navbar": {
+      "style": "fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-5xl backdrop-blur-xl bg-[#0A0A0A]/80 border border-white/10 rounded-full px-6 py-4 flex items-center justify-between",
+      "logo": "w-10 h-10 rounded-full bg-[#0066FF] flex items-center justify-center text-white font-bold text-xl",
+      "links": "hidden md:flex items-center gap-8 text-sm font-medium text-white/80",
+      "cta": "hidden md:block bg-[#0066FF] text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-[#0052CC] transition-colors shadow-[0_0_15px_rgba(0,102,255,0.3)]",
+      "mobile_menu": "md:hidden text-white"
+    },
+    "buttons": {
+      "primary": "bg-[#0066FF] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#0052CC] hover:shadow-[0_0_20px_rgba(0,102,255,0.4)] transition-all",
+      "secondary": "border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-all"
+    },
+    "form_inputs": {
+      "style": "bg-[#111111] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#0066FF] focus:ring-1 focus:ring-[#0066FF] w-full"
+    }
+  },
+  "pages": {
+    "home": {
+      "hero": "Full height (min-h-screen). Background: Cinematic video showreel (fallback to image). Overlay: bg-[#0A0A0A]/60. Content: 'Croissance & Visibilité', CTAs 'Demander un devis' + 'Voir le portfolio'.",
+      "about_snippet": "Introduce CEO Samuel MFumunzimbu. Image left, bold text right.",
+      "expertise_pillars": "Interactive bento grid. Branding, Audiovisual, Digital/Web, Event.",
+      "stats": "Large numbers counting up on scroll (e.g., +50 Projects, +10M Views).",
+      "testimonials": "Carousel or grid of client quotes.",
+      "footer_banner": "Massive text 'PRÊT À CRÉER ?' with CTA button."
+    },
+    "about": {
+      "mission_vision": "Large typography focused layout.",
+      "ceo_message": "Editorial style layout, large drop cap, signature.",
+      "methodology": "Numbered timeline: 1. Brief -> 2. Stratégie -> 3. Création -> 4. Diffusion."
+    },
+    "services": {
+      "layout": "Alternating left/right image and text sections with high spacing (py-32).",
+      "sections": ["Branding & Identité", "Production Audiovisuelle", "Social Media & Publicité", "Développement Web", "Organisation Événementielle"]
+    },
+    "portfolio": {
+      "layout": "Dynamic filters at the top (All, Branding, Video, Web, Event).",
+      "grid": "Masonry or strict grid of HD projects with hover play video effect or image zoom."
+    },
+    "contact": {
+      "layout": "Two columns. Left: Contact info (WhatsApp, Phone, Email) + FAQ accordion. Right: Multi-step or long custom quote form.",
+      "form_fields": "Service checkboxes (Pill toggle style), Budget selector (dropdown/radio), Description (textarea)."
+    }
+  },
+  "media": {
+    "images": {
+      "ceo_portrait": "https://images.pexels.com/photos/7446948/pexels-photo-7446948.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "audiovisual": "https://images.unsplash.com/photo-1612548403247-aa2873e9422d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxjaW5lbWF0aWMlMjBmaWxtJTIwcHJvZHVjdGlvbiUyMGNhbWVyYXxlbnwwfHx8fDE3ODcxOTg1NzJ8MA&ixlib=rb-4.1.0&q=85",
+      "branding": "https://images.pexels.com/photos/8128188/pexels-photo-8128188.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "web_dev": "https://images.pexels.com/photos/256502/pexels-photo-256502.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "event": "https://images.pexels.com/photos/37975405/pexels-photo-37975405.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "hero_fallback": "https://images.unsplash.com/photo-1619099619226-f96e319e3732?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwyfHxjaW5lbWF0aWMlMjBmaWxtJTIwcHJvZHVjdGlvbiUyMGNhbWVyYXxlbnwwfHx8fDE3ODcxOTg1NzJ8MA&ixlib=rb-4.1.0&q=85"
+    },
+    "icons": "Use lucide-react."
+  },
+  "accessibility": {
+    "contrast": "Ensure white text against #0A0A0A background. Buttons must have hover and focus states.",
+    "aria": "Add aria-labels to icon buttons (like hamburger menu).",
+    "motion": "Respect prefers-reduced-motion for Framer Motion animations."
+  },
+  "instructions_to_main_agent": [
+    "You are building a multi-page React application using react-router-dom.",
+    "Install required dependencies: framer-motion, lucide-react, react-router-dom, react-fast-marquee, @studio-freight/lenis.",
+    "Do NOT use TypeScript (.tsx), use standard JavaScript (.jsx/.js).",
+    "Tailwind base color must be applied to the body: bg-[#0A0A0A] text-white.",
+    "Construct the Navigation as a floating pill matching the provided styles.",
+    "Implement the pages using React Router inside App.js.",
+    "Ensure the hero section on the homepage has a cinematic vibe with a dark overlay over the image/video.",
+    "The Contact form must have visual polish, using custom styled checkboxes/radio buttons for services and budget selection.",
+    "Add data-testid attributes to all interactive elements for testing."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not use generic centered layouts. Use asymmetrical bento grids or heavy left-alignment for typography.",
+    "Create depth using subtle borders (border-white/5) and glows (#0066FF/20), not generic heavy shadows.",
+    "Use glassmorphism strictly for the floating navbar and sticky elements (backdrop-blur-xl bg-[#0A0A0A]/80).",
+    "Never apply 'transition: all'. Explicitly define transition properties (e.g., transition-colors, transition-transform).",
+    "Never use AI assistant emojis (🤖, 💡, etc.). Use lucide-react SVGs.",
+    "All buttons must have a distinct hover state (color change + slight scale or glow).",
+    "Incorporate 2-3x more padding than usual (e.g., py-24 or py-32 for sections) to let the design breathe."
+  ]
+}
